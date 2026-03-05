@@ -1,0 +1,27 @@
+{
+  "name": "breathe-cli",
+  "version": "1.0.0",
+  "description": "Terminal breathing exercise companion with animated visual guides",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "breathe": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "npx ts-node src/index.ts"
+  },
+  "keywords": ["breathing", "wellness", "cli", "meditation", "stress-relief"],
+  "author": "GAMBLEG",
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^14.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.2.3",
+    "typescript": "^5.9.2"
+  }
+}
